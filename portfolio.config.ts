@@ -48,7 +48,7 @@ export const profile = {
   currentPosition: 'Ex Software Engineering Intern at Hindustan Aeronautics Limited (HAL)',
   location: 'Bengaluru, India',
   // TODO: update after Vercel deploy
-  siteUrl: 'https://vscode-portfolio.vercel.app',
+  siteUrl: 'https://rasesh-portfolio.vercel.app',
   // TODO: point at your fork, not the template repo
   repository: 'https://github.com/Raseshh/vscode-portfolio',
   metaDescription:
