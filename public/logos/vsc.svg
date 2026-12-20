@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" width="566" height="549" viewBox="0 0 566 549">
+  <defs>
+    <!-- One gear tooth sector (30° period), rotated 12 times around the center -->
+    <path id="gear-sector"
+      d="M 385 274.5
+         A 102 102 0 0 1 384.24 286.93
+         Q 396.5 290.5 404.92 297.1
+         A 124 124 0 0 1 399.89 315.89
+         Q 388.0 317.5 376.89 314.35
+         A 102 102 0 0 1 371.33 325.5"
+      fill="none"
+      stroke="#064567"
+      stroke-width="20"
+      stroke-linecap="round"
+      stroke-linejoin="round"/>
+  </defs>
+
+  <!-- Rounded white background card -->
+  <rect x="0" y="0" width="566" height="549" rx="56" ry="56" fill="#FEFEFE"/>
+
+  <!-- Outer circular ring -->
+  <circle cx="283" cy="274.5" r="200" fill="none" stroke="#064567" stroke-width="18"/>
+
+  <!-- Four circular nodes at N, S, E, W -->
+  <g fill="#FEFEFE" stroke="#064567" stroke-width="18">
+    <circle cx="283" cy="74.5" r="26"/>
+    <circle cx="283" cy="474.5" r="26"/>
+    <circle cx="83" cy="274.5" r="26"/>
+    <circle cx="483" cy="274.5" r="26"/>
+  </g>
+
+  <!-- Gear body: 12 smooth curved teeth -->
+  <g>
+    <use href="#gear-sector" transform="rotate(0 283 274.5)"/>
+    <use href="#gear-sector" transform="rotate(30 283 274.5)"/>
+    <use href="#gear-sector" transform="rotate(60 283 274.5)"/>
+    <use href="#gear-sector" transform="rotate(90 283 274.5)"/>
+    <use href="#gear-sector" transform="rotate(120 283 274.5)"/>
+    <use href="#gear-sector" transform="rotate(150 283 274.5)"/>
+    <use href="#gear-sector" transform="rotate(180 283 274.5)"/>
+    <use href="#gear-sector" transform="rotate(210 283 274.5)"/>
+    <use href="#gear-sector" transform="rotate(240 283 274.5)"/>
+    <use href="#gear-sector" transform="rotate(270 283 274.5)"/>
+    <use href="#gear-sector" transform="rotate(300 283 274.5)"/>
+    <use href="#gear-sector" transform="rotate(330 283 274.5)"/>
+  </g>
+
+  <!-- Inner gear circle -->
+  <circle cx="283" cy="274.5" r="64" fill="none" stroke="#064567" stroke-width="20"/>
+</svg>

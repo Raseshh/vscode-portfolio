@@ -1,0 +1,106 @@
+.terminal {
+  height: 100%;
+  overflow-y: auto;
+  padding: 6px 20px 10px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--text-color);
+  cursor: text;
+}
+
+.line {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.accent {
+  color: var(--accent-color);
+}
+
+.muted {
+  color: var(--text-muted);
+}
+
+.error {
+  color: var(--error);
+}
+
+.success {
+  color: var(--success);
+}
+
+.keyword {
+  color: var(--syntax-keyword);
+}
+
+.string {
+  color: var(--syntax-string);
+}
+
+.property {
+  color: var(--syntax-property);
+}
+
+.function {
+  color: var(--syntax-function);
+}
+
+.link {
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 2px;
+}
+
+.link:hover {
+  text-decoration-color: currentColor;
+}
+
+.inputLine {
+  display: flex;
+  align-items: center;
+  white-space: pre;
+}
+
+/* The native caret is hidden and drawn as a block, line or underline after
+   the text, following terminal.integrated.cursorStyle */
+.inputWrapper {
+  position: relative;
+  display: inline-flex;
+  min-width: 0;
+  flex: 1;
+}
+
+.input {
+  width: 100%;
+  padding: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: var(--text-color);
+  font: inherit;
+  caret-color: var(--text-color);
+}
+
+.inputWrapper[data-cursor='block'] .input {
+  caret-shape: block;
+}
+
+.inputWrapper[data-cursor='underline'] .input {
+  caret-shape: underscore;
+}
+
+.inputWrapper[data-cursor='line'] .input {
+  caret-shape: bar;
+}
+
+@media (max-width: 600px) {
+  .terminal {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+}
+
+.input:focus-visible {
+  outline: none;
+}
